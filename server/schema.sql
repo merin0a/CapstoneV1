@@ -3,7 +3,7 @@ CREATE TABLE IF NOT EXISTS households (
 );
 CREATE TABLE IF NOT EXISTS users (
  id SERIAL PRIMARY KEY, name TEXT NOT NULL, email TEXT UNIQUE NOT NULL,
- password_hash TEXT NOT NULL, role TEXT NOT NULL CHECK(role IN ('resident','admin','guard')),
+password_hash TEXT NOT NULL, role TEXT NOT NULL DEFAULT 'resident' CHECK(role IN ('resident','admin','guard')),
  household_id INTEGER REFERENCES households(id), created_at TIMESTAMPTZ NOT NULL DEFAULT now()
 );
 CREATE TABLE IF NOT EXISTS sessions (

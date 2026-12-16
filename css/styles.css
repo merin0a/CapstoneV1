@@ -423,8 +423,7 @@ body.side-open .side {
 
 .icon-btn .ic,
 .bn .ic,
-.quick-ic .ic,
-.role-card .ic {
+.quick-ic .ic {
   width: 22px;
   height: 22px;
 }
@@ -1690,7 +1689,7 @@ table.t {
   align-items: center;
 }
 
-/* Login role cards */
+/* Login card */
 .auth-card {
   position: relative;
   width: 100%;
@@ -1928,7 +1927,7 @@ dialog::backdrop {
 }
 
 .auth-side {
-  flex: none;
+  flex: 1 0 auto;
   width: 100%;
   min-height: auto;
   padding: 28px 16px 45px;
@@ -1940,7 +1939,10 @@ dialog::backdrop {
 }
 
 .auth-card {
+.auth-card {
   position: relative;
+  display: flex;
+  flex-direction: column;
   top: auto;
   left: auto;
   right: auto;
@@ -1956,6 +1958,10 @@ dialog::backdrop {
   box-shadow: 0 12px 40px rgba(0, 0, 0, .18);
 }
 
+#login-error:empty {
+  display: none;
+}
+
 .auth-card .field {
   gap: 6px;
 }
@@ -1963,25 +1969,6 @@ dialog::backdrop {
 .auth-card .input,
 .auth-card .btn {
   min-height: 44px;
-}
-
-.role-grid {
-  display: grid;
-  grid-template-columns: 1fr;
-  gap: 12px;
-  width: 100%;
-}
-
-.role-card {
-  display: flex;
-  flex-direction: row;
-  align-items: center;
-  gap: 12px;
-  padding: 13px;
-}
-
-.role-card small {
-  display: block;
 }
 
 @media (max-width: 600px) {
@@ -2004,10 +1991,6 @@ dialog::backdrop {
 
   .auth-card {
     padding: 18px;
-  }
-
-  .role-card {
-    padding: 12px;
   }
 }
 

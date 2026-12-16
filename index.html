@@ -2,120 +2,78 @@
 <html lang="en">
 
 <head>
-    <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="theme-color" content="#0C7A63">
-    <title>Subdivision Connect · Carmela Subdivision</title>
-    <meta name="description"
-        content="AI-Assisted Security & Reporting System for Camella Homes Urdaneta (Carmela Subdivision).">
-    <meta property="og:title" content="Subdivision Connect · Carmela Subdivision">
-    <meta property="og:description"
-        content="One place for Carmela Subdivision to report problems, follow who is responsible, and log the gate.">
-    <meta property="og:type" content="website">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0C7A63">
+  <title>Subdivision Connect · Carmela Subdivision</title>
+  <meta name="description"
+    content="AI-Assisted Security & Reporting System for Camella Homes Urdaneta (Carmela Subdivision).">
+  <meta property="og:title" content="Subdivision Connect · Carmela Subdivision">
+  <meta property="og:description"
+    content="One place for Carmela Subdivision to report problems, follow who is responsible, and log the gate.">
+  <meta property="og:type" content="website">
 
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link rel="stylesheet"
-        href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap">
-    <link rel="stylesheet" href="./css/styles.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet"
+    href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap">
+  <link rel="stylesheet" href="./css/styles.css?v=3">
 </head>
 
 <body>
 
-    <svg width="0" height="0" style="position:absolute" aria-hidden="true">
-        <symbol id="i-home" viewBox="0 0 24 24">
-            <path d="M3 11l9-8 9 8" />
-            <path d="M5 10v10h14V10" />
-            <path d="M10 20v-6h4v6" />
-        </symbol>
+  <div class="auth">
 
-        <symbol id="i-grid" viewBox="0 0 24 24">
-            <rect x="3" y="3" width="7" height="7" rx="1.5" />
-            <rect x="14" y="3" width="7" height="7" rx="1.5" />
-            <rect x="3" y="14" width="7" height="7" rx="1.5" />
-            <rect x="14" y="14" width="7" height="7" rx="1.5" />
-        </symbol>
+    <section class="auth-hero">
+      <div class="brand">
+        <span class="logo">SC</span>
+        <div>
+          <b>Camella Homes Urdaneta System</b>
+        </div>
+      </div>
 
-        <symbol id="i-users" viewBox="0 0 24 24">
-            <circle cx="9" cy="8" r="3.5" />
-            <path d="M2.5 20c.5-3.5 3-5.5 6.5-5.5s6 2 6.5 5.5" />
-            <circle cx="17" cy="9" r="2.5" />
-            <path d="M17 14.5c2.5 0 4 1.5 4.5 4.5" />
-        </symbol>
+      <h1>AI-Assisted Security &amp; Reporting System for Camella Homes Urdaneta</h1>
 
-        <symbol id="i-door" viewBox="0 0 24 24">
-            <path d="M6 21V4h9l3 2v15M3 21h18" />
-            <circle cx="12" cy="13" r=".8" />
-        </symbol>
-    </svg>
+      <p>
+        One place for Carmela Subdivision to report problems, follow who is responsible, and log the gate.
+      </p>
+    </section>
 
-    <div class="auth">
+    <section class="auth-side">
+      <div class="auth-card card">
+        <div class="auth-heading">
+          <h2 id="login-title">Log in</h2>
 
-        <section class="auth-hero">
-            <div class="brand">
-                <span class="logo">
-                    <svg class="ic" aria-hidden="true">
-                        <use href="#i-home" />
-                    </svg>
-                </span>
-                <div>
-                    <b>Camella Homes Urdaneta System</b>
-                </div>
-            </div>
+          <p class="muted small" id="login-description">
+            Enter your email and password.
+          </p>
+        </div>
 
-            <h1>AI-Assisted Security &amp; Reporting System for Camella Homes Urdaneta</h1>
+        <form class="stack" id="demo-login">
+          <label class="field">
+            <span class="field-l">Email</span>
+            <input class="input" type="email" name="email" required placeholder="you@example.com">
+          </label>
 
-            <p>
-                One place for Carmela Subdivision to report problems, follow who is responsible, and log the gate.
-            </p>
-        </section>
+          <label class="field">
+            <span class="field-l">Password</span>
+            <input class="input" type="password" name="pass" placeholder="Enter your password" required autocomplete="current-password">
+          </label>
 
-        <section class="auth-side">
-            <div class="auth-card card">
-                <div class="auth-heading">
-                    <h2>Choose your role</h2>
-                    <p class="muted small">
-                        Select your role to log in.
-                    </p>
-                </div>
+          <button class="btn primary block" type="submit">
+            Log in
+          </button>
+          <p id="login-error" role="alert" class="muted"></p>
+        </form>
+      </div>
+    </section>
 
-                <div class="role-grid">
-                    <a class="role-card" href="./login.html?role=resident">
-                        <svg class="ic" aria-hidden="true">
-                            <use href="#i-users" />
-                        </svg>
-                        <span>
-                            <b>Resident</b>
-                            <small>Report issues, request repairs, pre-register visitors</small>
-                        </span>
-                    </a>
+  </div>
 
-                    <a class="role-card" href="./login.html?role=admin">
-                        <svg class="ic" aria-hidden="true">
-                            <use href="#i-grid" />
-                        </svg>
-                        <span>
-                            <b>HOA Admin</b>
-                            <small>Dashboard, reports, visitor log, announcements</small>
-                        </span>
-                    </a>
+  <div id="toast-root" aria-live="polite"></div>
 
-                    <a class="role-card" href="./login.html?role=guard">
-                        <svg class="ic" aria-hidden="true">
-                            <use href="#i-door" />
-                        </svg>
-                        <span>
-                            <b>Guard</b>
-                            <small>Gate check-in and visitor log</small>
-                        </span>
-                    </a>
-                </div>
-            </div>
-        </section>
-
-    </div>
-
-    <script src="./js/theme.js"></script>
+  <script src="./js/theme.js"></script>
+  <script src="./js/login.js"></script>
 </body>
 
 </html>

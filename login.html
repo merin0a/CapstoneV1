@@ -33,35 +33,40 @@
       </p>
     </section>
 
-    <div class="auth-heading">
-      <h2 id="login-title">Log in</h2>
-      <p class="muted small" id="login-description">
-        Enter your email and password.
-      </p>
-    </div>
+    <section class="auth-side">
+      <div class="auth-card card">
+        <div class="auth-heading">
+          <h2 id="login-title">Log in</h2>
 
-    <form class="stack" id="demo-login">
-      <label class="field">
-        <span class="field-l">Email</span>
-        <input class="input" type="email" name="email" required placeholder="you@example.com">
-      </label>
+          <p class="muted small" id="login-description">
+            Enter your email and password.
+          </p>
+        </div>
 
-      <label class="field">
-        <span class="field-l">Password</span>
-        <input class="input" type="password" name="pass" placeholder="Enter your password" required
-          autocomplete="current-password">
-      </label>
+        <form class="stack" id="demo-login">
+          <label class="field">
+            <span class="field-l">Email</span>
+            <input class="input" type="email" name="email" required placeholder="you@example.com">
+          </label>
 
-      <button class="btn primary block" type="submit">
-        Log in
-      </button>
-      <p id="login-error" role="alert" class="muted"></p>
-    </form>
+          <label class="field">
+            <span class="field-l">Password</span>
+            <input class="input" type="password" name="pass" placeholder="Enter your password" required autocomplete="current-password">
+          </label>
+
+          <button class="btn primary block" type="submit">
+            Log in
+          </button>
+          <p id="login-error" role="alert" class="muted"></p>
+        </form>
+      </div>
+    </section>
 
   </div>
 
   <div id="toast-root" aria-live="polite"></div>
 
+  <script src="./js/theme.js"></script>
   <script src="./js/login.js"></script>
 
 </body>
