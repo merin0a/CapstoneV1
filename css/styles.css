@@ -1939,7 +1939,6 @@ dialog::backdrop {
 }
 
 .auth-card {
-.auth-card {
   position: relative;
   display: flex;
   flex-direction: column;

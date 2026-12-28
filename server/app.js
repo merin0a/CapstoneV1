@@ -65,6 +65,7 @@ export function createApp(db, { production = false, origin } = {}) {
     await db.query("INSERT INTO sessions(token_hash,user_id,expires_at) VALUES($1,$2,now()+interval '8 hours')", [digest(token), user.id]);
     res.cookie('sc_session', token, { httpOnly: true, sameSite: 'strict', secure: production, maxAge: 8 * 60 * 60 * 1000, path: '/' });
     delete user.password_hash;
+    user.role = user.role || 'resident';
     res.json({ user });
   });
   app.use(async (req, res, next) => {
